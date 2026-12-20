@@ -125,7 +125,13 @@ All five tickets submitted and correctly routed across Sales, IT, and HR departm
 ![Ticket resolved](screenshots/Screenshot_18.png)
 Test User1 reported being locked out of their account. Verified and cleared the lockout in Active Directory via ADUC, then documented the resolution in the ticket and advised the user on avoiding repeat lockouts.
 
-#### 15. Ticket 3 — Employee offboarding (High priority)
+#### 15. Ticket 2 — Password reset request (Normal priority, closed without action)
+**Screenshot: `Screenshot_27.png`**
+
+![Ticket closed as no longer applicable](screenshots/Screenshot_27.png)
+Test User2 requested a password reset. Before the reset was performed, the same user was offboarded via the ticket above. Rather than resetting the password on an account about to be disabled, I closed this ticket as no-longer-applicable and documented why — reflecting a judgment call a real Tier-1 tech has to make when overlapping requests come in.
+
+#### 16. Ticket 3 — Employee offboarding (High priority)
 **Screenshots: `Screenshot_19.png`, `Screenshot_20.png`, `Screenshot_21.png`, `Screenshot_22.png`, `Screenshot_24.png`, `Screenshot_37.png`, `Screenshot_35.png`, `Screenshot_26.png`**
 
 ![Ticket opened, priority escalated](screenshots/Screenshot_19.png)
@@ -151,12 +157,6 @@ Rather than a single "disable and done" action, I ran a fuller offboarding check
 
 ![Ticket closed with full resolution notes](screenshots/Screenshot_26.png)
 Documented the full checklist in the ticket resolution notes and closed the ticket.
-
-#### 16. Ticket 2 — Password reset request (Normal priority, closed without action)
-**Screenshot: `Screenshot_27.png`**
-
-![Ticket closed as no longer applicable](screenshots/Screenshot_27.png)
-Test User2 requested a password reset. Before the reset was performed, the same user was offboarded via the ticket above. Rather than resetting the password on an account about to be disabled, I closed this ticket as no-longer-applicable and documented why — reflecting a judgment call a real Tier-1 tech has to make when overlapping requests come in.
 
 #### 17. Ticket 4 — Department transfer (Normal priority)
 **Screenshots: `Screenshot_28.png`, `Screenshot_38.png`, `Screenshot_39.png`, `Screenshot_40.png`, `Screenshot_32.png`**
