@@ -8,7 +8,7 @@ I deployed osTicket, an open-source support ticketing platform, on a new Ubuntu 
 
 Along the way, I caught and corrected several real configuration issues: a PHP extension no longer available in PHP 8.5 (chose to skip it and document why rather than force a workaround), a department-routing default that would have misrouted general IT tickets into HR, and — while working the department transfer ticket — a stale Sales-Team security group membership left over from the original AD lab's OU move, which I found and cleaned up as part of the ticket resolution.
 
-## Languages and Utilities Used
+## Tools Used
 
 - VirtualBox (hypervisor)
 - Ubuntu Server 26.04 LTS
